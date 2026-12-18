@@ -144,6 +144,40 @@ Pop-Location
 ```
 
 ## Deployment Notes
+## AI Development Experience – Code0
+
+Code0, the AI-powered VS Code extension by Frigga Cloud Labs,
+was used as a development assistant during the development
+of OpsDesk.
+
+The objective was to improve development efficiency, understand
+application architecture, identify potential issues, and maintain
+clean and readable code.
+
+AI suggestions were reviewed independently to understand their
+purpose and ensure compatibility with the application.
+
+### Code0-Assisted Development Activities
+
+| Activity | Code0 Assistance | Independent Verification | Outcome |
+|---|---|---|---|
+| Application Architecture | Assisted in understanding the MERN project structure and separation of responsibilities. | Reviewed frontend components, backend routes, controllers and database models. | Maintainable application architecture. |
+| Backend API Development | Assisted in reviewing authentication and incident management REST APIs. | Verified API routes, request parameters and response handling. | Structured API implementation. |
+| MongoDB Integration | Assisted in reviewing database configuration and Mongoose schemas. | Verified database connectivity and record persistence. | Reliable database integration. |
+| Debugging and Error Handling | Assisted in identifying backend connectivity issues and input validation improvements. | Reviewed terminal errors, tested fixes and restarted the application. | Improved application reliability. |
+| Testing and Code Quality | Assisted in reviewing test cases and identifying potential edge cases. | Executed relevant tests and reviewed application behavior. | Improved maintainability and test coverage. |
+
+### Key Learnings
+
+- Understanding complete MERN stack application workflows.
+- Implementing and reviewing REST APIs.
+- Managing MongoDB connections and data models.
+- Debugging frontend and backend communication issues.
+- Evaluating AI-generated suggestions independently.
+- Maintaining structured and readable source code.
+
+Code0 was used as a development assistant rather than a
+replacement for independent engineering judgment.
 
 - Use a MongoDB database with network access limited to the deployed API and least-privilege credentials.
 - Set a unique secret and `NODE_ENV=production`; production session cookies are `Secure`, `HttpOnly`, and `SameSite=Lax`.
