@@ -184,4 +184,7 @@ replacement for independent engineering judgment.
 - Set `CLIENT_URL` to the deployed frontend origin and configure the frontend API URL or route `/api` to the API service.
 - Keep frontend and API on the same site for the configured `SameSite=Lax` session cookie behavior. If deployment topology requires cross-site cookies, review cookie and CSRF protections before changing `SameSite`.
 - Run `npm test` and the client production build in CI. Configure `TEST_MONGODB_URI` for the database-backed workflow tests.
-<img width="1900" height="886" alt="Screenshot 2026-12-19 011714" src="https://github.com/user-attachments/assets/cf8637be-2db8-4f56-9273-0e21f029e1e2" />
+<img width="1900" height="886" alt="Screenshot 2026-12-19 011714" src="https://github.com/user-attachments/assets/cf8637be-2db8-4f56-9273-0e21f029e1e2" /><img width="1670" height="798" alt="Screenshot 2026-12-19 011727" src="https://github.com/user-attachments/assets/9192cd21-c7ec-4c67-bfe1-930108271fa1" /> <img width="1915" height="782" alt="Screenshot 2026-12-19 011740" src="https://github.com/user-attachments/assets/9802b74e-fe2d-4f3b-b8a3-6cf27f179441" /> <img width="1913" height="852" alt="Screenshot 2026-12-19 011749" src="https://github.com/user-attachments/assets/6f8cc37f-02f4-4d44-a817-9905211ae44a" />
+
+
+
